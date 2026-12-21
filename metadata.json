@@ -1,0 +1,6 @@
+{
+  "name": "Aayush AI",
+  "description": "Personal AI assistant with streaming chat, camera vision analysis, and voice interaction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

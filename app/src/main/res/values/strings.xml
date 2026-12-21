@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">Aayush AI</string>
+    <string name="app_tagline">Your personal AI assistant</string>
+    <string name="creator_label">Created by Aayush</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_camera">Camera</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_about">About</string>
+
+    <!-- API Key Notice -->
+    <string name="firebase_notice_short">Add ANTHROPIC_API_KEY in AI Studio Secrets</string>
+    <string name="firebase_notice_detail">Set ANTHROPIC_API_KEY in the Secrets panel in AI Studio to connect Aayush AI to Claude Sonnet 5.5 with multi-turn chat, vision, and voice.</string>
+    <string name="sample_badge">SETUP</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">Aayush AI</string>
+    <string name="chat_subtitle">Ask anything, attach a photo, or speak</string>
+    <string name="chat_input_hint">Ask Aayush AI anything…</string>
+    <string name="chat_send_cd">Send message</string>
+    <string name="chat_attach_photo_cd">Attach photo from gallery</string>
+    <string name="chat_new_session_cd">Start new conversation</string>
+    <string name="chat_history_cd">Conversation history</string>
+    <string name="chat_history_title">Recent Conversations</string>
+    <string name="chat_history_empty">No saved conversations yet. Start chatting below!</string>
+    <string name="chat_delete_session_cd">Delete conversation</string>
+    <string name="chat_remove_attachment_cd">Remove attached image</string>
+    <string name="chat_copy_message_cd">Copy response</string>
+    <string name="chat_speak_message_cd">Read response aloud</string>
+    <string name="chat_stop_speaking_cd">Stop reading aloud</string>
+    <string name="chat_copied_toast">Copied to clipboard</string>
+    <string name="chat_welcome_title">How can I help today?</string>
+    <string name="chat_welcome_body">Explore ideas, analyze photos with your camera, or talk naturally using voice.</string>
+    <string name="chat_suggestion_1">Plan a productive study routine for this week</string>
+    <string name="chat_suggestion_2">Explain how quantum computing works simply</string>
+    <string name="chat_suggestion_3">Write a crisp intro message for a job application</string>
+    <string name="chat_suggestion_4">Suggest 5 quick high-protein vegetarian meals</string>
+    <string name="chat_thinking">Thinking…</string>
+    <string name="chat_voice_shortcut_cd">Open voice assistant</string>
+    <string name="chat_camera_shortcut_cd">Open camera vision</string>
+    <string name="chat_attached_image_cd">Attached image</string>
+    <string name="chat_image_attached_badge">Photo ready</string>
+
+    <!-- Camera Vision Screen -->
+    <string name="camera_title">Vision</string>
+    <string name="camera_subtitle">Point, capture, or pick a photo</string>
+    <string name="camera_permission_title">Camera access lets you scan directly</string>
+    <string name="camera_permission_body">Grant camera permission to capture scenes live, or choose any photo from your gallery with zero extra permissions.</string>
+    <string name="camera_grant_button">Allow Camera</string>
+    <string name="camera_pick_gallery">Choose from Gallery</string>
+    <string name="camera_capture_cd">Capture photo</string>
+    <string name="camera_flip_cd">Switch camera</string>
+    <string name="camera_flash_cd">Toggle flash</string>
+    <string name="camera_retake">Retake</string>
+    <string name="camera_prompt_hint">Ask about this photo…</string>
+    <string name="camera_analyze">Analyze</string>
+    <string name="camera_send_to_chat">Continue in Chat</string>
+    <string name="camera_preset_describe">Describe this</string>
+    <string name="camera_preset_text">Extract text</string>
+    <string name="camera_preset_explain">Explain details</string>
+    <string name="camera_preset_ideas">Creative ideas</string>
+    <string name="camera_capture_error">Unable to capture photo. Please try again or pick from gallery.</string>
+    <string name="camera_unavailable">Camera preview unavailable on this device. Use gallery picker below.</string>
+    <string name="camera_preview_cd">Live camera preview</string>
+    <string name="camera_captured_cd">Captured image for analysis</string>
+
+    <!-- Voice Screen -->
+    <string name="voice_title">Voice</string>
+    <string name="voice_subtitle">Hands-free speech interaction</string>
+    <string name="voice_tap_to_speak">Tap orb to speak</string>
+    <string name="voice_listening">Listening…</string>
+    <string name="voice_thinking">Preparing answer…</string>
+    <string name="voice_speaking">Speaking response…</string>
+    <string name="voice_permission_hint">Allow microphone access for live speech recognition, or type a prompt below.</string>
+    <string name="voice_grant_mic">Allow Microphone</string>
+    <string name="voice_unavailable">Speech recognition isn\'t available on this device. You can still type prompts and hear spoken replies.</string>
+    <string name="voice_auto_speak">Speak replies automatically</string>
+    <string name="voice_stop">Stop</string>
+    <string name="voice_orb_cd">Voice assistant orb</string>
+    <string name="voice_open_chat">View in Chat</string>
+    <string name="voice_you_said">You said</string>
+    <string name="voice_assistant_reply">Aayush AI reply</string>
+    <string name="voice_quick_prompt_hint">Or type a quick question…</string>
+    <string name="voice_submit_cd">Ask question</string>
+
+    <!-- About & Settings Screen -->
+    <string name="about_title">About</string>
+    <string name="about_subtitle">App details &amp; preferences</string>
+    <string name="about_app_desc">Aayush AI is a personal AI assistant designed to help users answer questions, chat, interact using voice, and use camera features through a simple mobile-friendly interface.</string>
+    <string name="about_features_title">Core Features</string>
+    <string name="about_feature_chat_title">AI Chat &amp; Answers</string>
+    <string name="about_feature_chat_desc">Multi-turn conversations with saved local history, copy, and read-aloud actions.</string>
+    <string name="about_feature_camera_title">Camera &amp; Vision</string>
+    <string name="about_feature_camera_desc">Live CameraX capture and zero-permission Photo Picker for visual Q&amp;A.</string>
+    <string name="about_feature_voice_title">Voice Interaction</string>
+    <string name="about_feature_voice_desc">On-device speech recognition and customizable Text-to-Speech responses.</string>
+    <string name="about_feature_mobile_title">Adaptive Mobile Design</string>
+    <string name="about_feature_mobile_desc">Edge-to-edge Material 3 experience for phones, foldables, and tablets.</string>
+    <string name="about_details_title">Project Details</string>
+    <string name="about_detail_name_label">App name</string>
+    <string name="about_detail_name_value">Aayush AI</string>
+    <string name="about_detail_creator_label">Creator</string>
+    <string name="about_detail_creator_value">Aayush</string>
+    <string name="about_detail_platform_label">Platform</string>
+    <string name="about_detail_platform_value">Android (Kotlin &amp; Compose)</string>
+    <string name="about_detail_tested_label">Capabilities</string>
+    <string name="about_detail_tested_value">Chat, Camera, Voice</string>
+    <string name="about_detail_ai_status_label">AI backend</string>
+    <string name="about_detail_ai_status_value">Claude Sonnet 5.5 (key missing)</string>
+    <string name="about_preferences_title">Preferences</string>
+    <string name="about_theme_label">Appearance</string>
+    <string name="about_theme_dark">Dark</string>
+    <string name="about_theme_light">Light</string>
+    <string name="about_theme_system">System</string>
+    <string name="about_voice_speed_label">Voice speed</string>
+    <string name="about_clear_history">Clear all chat history</string>
+    <string name="about_clear_confirm_title">Clear conversation history?</string>
+    <string name="about_clear_confirm_body">This removes all locally saved chats from this device.</string>
+    <string name="about_cancel">Cancel</string>
+    <string name="about_clear_action">Clear all</string>
+</resources>
